@@ -1,0 +1,18 @@
+# Render output & media (kept out of git; see README)
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.zip
+noaudio.mp4
+out/
+frames/
+f1/
+f2/
+f3/
+f4/
+fg/
+__pycache__/
+*.pyc
+.env
+*.log
